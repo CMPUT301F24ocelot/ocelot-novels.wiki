@@ -2,5 +2,5 @@ Welcome to the ocelot-novels wiki!
 
 ***
 
-## Meeting
+# Meetings
 * [Meeting 1](/)
