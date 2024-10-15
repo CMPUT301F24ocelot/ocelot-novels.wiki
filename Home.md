@@ -11,9 +11,9 @@
 ***
 # Team Members
 
-    Akshay Krishna (akshaydi)
-    Dipen Kumar (dipenkum)
-    Gareth War (war)
-    Rishav Kumar (rishav4)
-    Nathan Barret (nbarret1)
-    Rohan Jethwani (rjethwan)
+* Akshay Krishna (akshaydi)
+* Dipen Kumar (dipenkum)
+* Gareth War (war)
+* Rishav Kumar (rishav4)
+* Nathan Barret (nbarret1)
+* Rohan Jethwani (rjethwan)
