@@ -1,7 +1,7 @@
 # Welcome to the Ocelot-Novels wiki!
 
 
-# Menu
+## Menu
 
 * [Meetings](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Meetings)
 * [Product Backlog](https://github.com/orgs/CMPUT301F24ocelot/projects/1/views/1)
@@ -9,11 +9,13 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 ***
-# Team Members
+## Team Members
 
-* Akshay Krishna (akshaydi)
-* Dipen Kumar (dipenkum)
-* Gareth War (war)
-* Rishav Kumar (rishav4)
-* Nathan Barret (nbarret1)
-* Rohan Jethwani (rjethwan)
+| Name  | CCID |
+| ------------- | ------------- |
+| Akshay Krishna  | akshaydi  |
+| Dipen Kumar Maheshwari  | dipenkum  |
+| Gareth War  | war  |
+| Rishav Kumar  | rishav4  |
+| Nathan Barret  | nbarret1  |
+| Rohan Jethwani  | rjethwan  |
