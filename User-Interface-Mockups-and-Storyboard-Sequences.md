@@ -1,3 +1,29 @@
+## Full Mockups
+
+
+***
+
+
+## Entrant/User Mockups
+
+
+***
+
+
+## Organizer Mockups
+
+
+***
+
+
+## Admin Mockups
+
+
+
+***
+***
+
+
 ## Full Story Board
 
 
@@ -7,7 +33,7 @@
 ***
 
 
-## Entrant/User
+## Entrant/User Storyboard
 
 
 <img width="671" alt="Screenshot 2024-10-15 at 12 39 16 AM" src="https://github.com/user-attachments/assets/38ee853b-39ba-4851-904c-5c1b8362cfeb">
@@ -18,7 +44,7 @@
 ***
 
 
-## Organizer
+## Organizer Storyboard
 
 <img width="559" alt="Screenshot 2024-10-15 at 12 41 24 AM" src="https://github.com/user-attachments/assets/c8a579fa-330e-469d-bcde-eb570e09b083">
 
@@ -30,7 +56,7 @@
 ***
 
 
-## Admin
+## Admin Storyboard
 
 <img width="635" alt="Screenshot 2024-10-15 at 12 42 20 AM" src="https://github.com/user-attachments/assets/26d58967-09ea-4618-97a0-5e35c42328dd">
 
@@ -40,3 +66,4 @@
 
 
 ***
+
