@@ -8,3 +8,12 @@
 * [CRC Cards](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Object-Oriented-Analysis-(CRC-Cards))
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
+***
+Team Members
+
+    Akshay Krishna (akshaydi)
+    Dipen Kumar (dipenkum)
+    Gareth War (war)
+    Rishav Kumar (rishav4)
+    Nathan Barret (nbarret1)
+    Rohan Jethwani (rjethwan)
