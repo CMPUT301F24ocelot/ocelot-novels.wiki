@@ -8,7 +8,7 @@ Meeting Notes:
 
 Worked on Project Part 2:
 * Dipen, Rishav, Akshay, Nathan contributed to Product Backlog.
-* Gareth, Rohan, Nathan worked on CRC Cards.
+* Gareth, Rohan worked on CRC Cards.
 * Dipen, Rishav, Akshay worked on Storyboard.
 
 
