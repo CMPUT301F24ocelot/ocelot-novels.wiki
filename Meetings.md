@@ -7,9 +7,10 @@ Meeting Notes:
 * Divided tasks in sub-teams for efficient use of time.
 
 Worked on Project Part 2:
-* Dipen, Rishav, Akshay, Nathan contributed to Product Backlog.
-* Gareth, Rohan worked on CRC Cards.
-* Dipen, Rishav, Akshay worked on Storyboard.
+* Dipen, Rishav, Akshay and Nathan contributed to Product Backlog.
+* Gareth and Rohan worked on CRC Cards.
+* Dipen, Rishav and Akshay worked on User Interface Mockups and Storyboard Sequences.
+* Nathan worked describing the User Interface Mockups.
 
 
 ***
