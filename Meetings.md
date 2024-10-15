@@ -8,9 +8,9 @@ Discussed the requirements for the project part 2
 Divided tasks in sub-teams for efficient use of time.
 
 Worked on Project Part 2:
-Dipen, Rishav, Akshay, Nathan contributed to Product Backlog.
-Gareth, Rohan, Nathan worked on CRC Cards.
-Dipen, Rishav, Akshay worked on Storyboard.
+* Dipen, Rishav, Akshay, Nathan contributed to Product Backlog.
+* Gareth, Rohan, Nathan worked on CRC Cards.
+* Dipen, Rishav, Akshay worked on Storyboard.
 
 
 ***
