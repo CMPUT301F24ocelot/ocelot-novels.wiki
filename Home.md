@@ -9,7 +9,7 @@
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 
 ***
-Team Members
+# Team Members
 
     Akshay Krishna (akshaydi)
     Dipen Kumar (dipenkum)
