@@ -114,6 +114,10 @@ Enables the organizer to edit or delete event-related details as necessary.|Noti
 Facilitates the relationship between events and the waiting list for the organizer.|PoolingSystem|
 Provides an interface for the organizer to view and monitor waiting list participants and event status.|QR Code|
 
+
+***
+
+
 # Admin
 
 ### AdminDB
@@ -152,6 +156,10 @@ Provides administrators with access to view profile details, including contact i
 | Oversees admin functions like removing inappropriate users, events, and facilities.|UserController|
 Allows admins to manage facilities, users, and events at a higher level.|EventController|
 Provides administrative control over system components for moderation and compliance with policies.|NotificationController|
+
+
+***
+
 
 # Notification
 
@@ -193,6 +201,10 @@ Allows users to enable or disable notifications for specific events and types.|P
 Tracks user preferences for notification delivery (e.g., app notifications).
 Applies preferences during notification creation and delivery.
 
+
+***
+
+
 # Profile
 
 ### ProfileActivity
@@ -230,6 +242,10 @@ Manages profile picture data, including uploads, updates, and removals.
 Allows other classes (such as ProfileController) to enable or disable notifications for specific events and types based on user preferences.|NotificationPreferences|
 Applies notification settings when sending notifications.
 
+
+***
+
+
 # PoolingSystem
 
 | Responsibilities | Collaborators |
@@ -237,6 +253,10 @@ Applies notification settings when sending notifications.
 | Randomly selects entrants from the waiting list based on the number of available spots for an event.|WaitingList|
 Manages re-selection if a selected entrant cancels or declines the invitation.|EventController|
 Communicates results to NotificationController to notify selected entrants.|NotificationController|
+
+
+***
+
 
 # WaitingList
 
@@ -247,6 +267,10 @@ Provides methods to add or remove entrants from the list.|EntrantController|
 Updates the list based on the selection or cancellation results from PoolingSystem.|PoolingSystem|
 Maintains the current count of entrants on the waiting list for capacity management.|EventDB|
 
+
+***
+
+
 # QRCode
 
 | Responsibilities | Collaborators |
@@ -254,6 +278,10 @@ Maintains the current count of entrants on the waiting list for capacity managem
 | Generates unique QR codes for each event, linking to the event’s details page. |EventActivity|
 Allows entrants to scan QR codes to access event details or register for the event. |EventController|
 Stores and manages QR code data (hash values) in Firebase Firestore.|Firebase Firestore|
+
+
+***
+
 
 # GeoLocation
 
