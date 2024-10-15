@@ -1,4 +1,4 @@
-### Meeting 1 - Oct 11, Friday
+## Meeting 1 - Oct 11, Friday
 
 Members in Attendance: Dipen, Rishav, Akshay, Gareth, Rohan, Nathan
 
@@ -11,3 +11,7 @@ Worked on Project Part 2:
 Dipen, Rishav, Akshay, Nathan contributed to Product Backlog.
 Gareth, Rohan, Nathan worked on CRC Cards.
 Dipen, Rishav, Akshay worked on Storyboard.
+
+
+***
+
