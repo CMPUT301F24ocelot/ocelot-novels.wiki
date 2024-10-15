@@ -1,22 +1,40 @@
 ## Full Mockups
+<img width="774" alt="Entrant1" src="https://github.com/user-attachments/assets/4b2d6939-b3c6-40a0-9dd3-2bd68db6d2fa">
+<img width="774" alt="Entrant2" src="https://github.com/user-attachments/assets/3f894455-8eab-4882-9a3f-fa727f89f7b0">
+<img width="590" alt="Entrant3" src="https://github.com/user-attachments/assets/056dc3de-3711-4358-9e3b-cf1f09a5fcfb">
+<img width="773" alt="Organizer1" src="https://github.com/user-attachments/assets/e026402b-9812-4b7e-a2b9-1c27d97a911e">
+<img width="771" alt="Organizer2" src="https://github.com/user-attachments/assets/576e086e-96c0-4842-ad04-405853faae1d">
+<img width="498" alt="Organizer3" src="https://github.com/user-attachments/assets/b3b29ef5-d0d6-4640-ba9c-41411bd61f3f">
+<img width="771" alt="Admin1" src="https://github.com/user-attachments/assets/66e8f236-e563-4bbf-8105-786ceaa3b22b">
+<img width="772" alt="Admin2" src="https://github.com/user-attachments/assets/b886fb26-5178-438b-9ebd-fa3064c59d2e">
 
 
 ***
 
 
 ## Entrant/User Mockups
+<img width="774" alt="Entrant1" src="https://github.com/user-attachments/assets/ff8c47ca-f0a5-4514-b763-b257bd8a52b6">
+<img width="774" alt="Entrant2" src="https://github.com/user-attachments/assets/40278d22-3537-413e-a61a-7c3d9a71b578">
+<img width="590" alt="Entrant3" src="https://github.com/user-attachments/assets/bca98815-b12c-4644-9dfc-c0ea98c87190">
 
 
 ***
 
 
 ## Organizer Mockups
+<img width="773" alt="Organizer1" src="https://github.com/user-attachments/assets/121bb6de-2951-4cc6-a032-f8a4d4d7d541">
+<img width="771" alt="Organizer2" src="https://github.com/user-attachments/assets/52c307b6-c579-4113-a2fb-fb290194c3d0">
+<img width="498" alt="Organizer3" src="https://github.com/user-attachments/assets/5784364c-5de1-4622-9853-e00e6d1d6cbe">
+
+
 
 
 ***
 
 
 ## Admin Mockups
+<img width="771" alt="Admin1" src="https://github.com/user-attachments/assets/f4137fb9-b29e-4544-8833-01b7fcfb285c">
+<img width="772" alt="Admin2" src="https://github.com/user-attachments/assets/666e689d-b0c4-4e50-a871-d986e1241343">
 
 
 
