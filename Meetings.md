@@ -15,3 +15,15 @@ Worked on Project Part 2:
 
 ***
 
+## Meeting 2 - Oct 19, Saturday
+
+* Members in Attendance: Dipen, Rishav, Akshay, Rohan, Nathan
+
+Meeting Notes:
+* Discussed the requirements for the project part 3.
+* Discussed and updated the user story points and product backlog and how to integrate them into the java classes.
+* Discussed about the firebase and how the database schema is going to be designed.
+
+TODO:
+* Read and learn about the firebase.
+* See discussion forums and note about any details.
