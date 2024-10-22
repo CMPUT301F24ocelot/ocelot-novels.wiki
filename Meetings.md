@@ -28,3 +28,19 @@ Meeting Notes:
 TODO:
 * Read and learn about the firebase.
 * See discussion forums and note about any details.
+
+***
+## Meeting 3 - Oct 21, Monday
+
+* Members in Attendance: Dipen, Rishav, Akshay, Gareth, Rohan, Nathan
+
+Meeting Notes:
+* Setup firebase and github repositary for the project part 3.
+* Discussed issues about the product backlog.
+* Divided tasks among sub-teams and started assigning task to each team member.
+
+TODO:
+* Start initial coding for the project
+
+
+
