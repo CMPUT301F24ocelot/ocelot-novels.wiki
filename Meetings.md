@@ -18,7 +18,7 @@ Worked on Project Part 2:
 ## Meeting 2 - Oct 19, Saturday
 
 * Members in Attendance: Dipen, Rishav, Akshay, Rohan, Nathan
-* Absentees: Gareth | Reason: Sikh.
+* Absentees: Gareth | Reason: Sick.
 
 Meeting Notes:
 * Discussed the requirements for the project part 3.
