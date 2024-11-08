@@ -169,9 +169,9 @@ Provides administrative control over system components for moderation and compli
 | --- | --- |
 | Displays notifications to users (entrants and organizers).|NotificationController|
 Allows users to view details about notifications (e.g., lottery results, event updates).|EntrantActivity|
-Provides a user interface for dismissing or marking notifications as read.|EventActivity|
+Provides a user interface for dismissing or marking notifications as read.|EventDetails|
 
-### NotificationController
+### NotificationUtlis
 
 | Responsibilities | Collaborators |
 | --- | --- |
@@ -234,12 +234,12 @@ Interacts with NotificationController to access and update user notification set
 Saves, updates, and retrieves profile information from Firebase Firestore.|Firebase Firestore|
 Manages profile picture data, including uploads, updates, and removals.
 
-### NotificationController
+### NotificationFragment
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Manages NotificationPreferences and provides access to user-specific settings.|ProfileController|
-Allows other classes (such as ProfileController) to enable or disable notifications for specific events and types based on user preferences.|NotificationPreferences|
+| Manages NotificationPreferences and provides access to user-specific settings.|NotificationUtlis|
+Allows other classes (such as ProfileController) to enable or disable notifications for specific events and types based on user preferences.|NotificationUtlis|
 Applies notification settings when sending notifications.
 
 
@@ -250,9 +250,9 @@ Applies notification settings when sending notifications.
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Randomly selects entrants from the waiting list based on the number of available spots for an event.|WaitingList|
+| Randomly selects entrants from the waiting list based on the number of available spots for an event.|WaitingListActivity|
 Manages re-selection if a selected entrant cancels or declines the invitation.|EventController|
-Communicates results to NotificationController to notify selected entrants.|NotificationController|
+Communicates results to NotificationController to notify selected entrants.|NotificationFragment|
 
 
 ***
@@ -262,7 +262,7 @@ Communicates results to NotificationController to notify selected entrants.|Noti
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores a list of entrants who have expressed interest in an event.|EventController|
+| Stores a list of entrants who have expressed interest in an event.|WaitingListActivity|
 Provides methods to add or remove entrants from the list.|EntrantController|
 Updates the list based on the selection or cancellation results from PoolingSystem.|PoolingSystem|
 Maintains the current count of entrants on the waiting list for capacity management.|EventDB|
@@ -275,7 +275,7 @@ Maintains the current count of entrants on the waiting list for capacity managem
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Generates unique QR codes for each event, linking to the event’s details page. |EventActivity|
+| Generates unique QR codes for each event, linking to the event’s details page. |EventDetails|
 Allows entrants to scan QR codes to access event details or register for the event. |EventController|
 Stores and manages QR code data (hash values) in Firebase Firestore.|Firebase Firestore|
 
@@ -287,7 +287,7 @@ Stores and manages QR code data (hash values) in Firebase Firestore.|Firebase Fi
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Verifies the geographic location of entrants attempting to join an event.|EventController|
+| Shows the entrants location on the map |MapsActivity|
 Enforces location-based restrictions if set by the event organizer.|EntrantController|
 Tracks the entrant’s location at the time of registration or access if required by the event.|Firebase Firestore|
 
