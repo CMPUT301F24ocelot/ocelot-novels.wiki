@@ -43,4 +43,19 @@ TODO:
 * Start initial coding for the project
 
 
+***
+
+## Meeting 4 - Oct 8, Friday
+
+* Members in Attendance: Dipen, Rishav, Akshay, Gareth, Rohan
+
+Meeting Notes:
+* Finalize the project part for each sub-team.
+* Doing UML and CRC Cards update.
+* Update Figma as per new design.
+
+TODO:
+* Submit part 3 and refine code and the architecture for final part
+
+
 
