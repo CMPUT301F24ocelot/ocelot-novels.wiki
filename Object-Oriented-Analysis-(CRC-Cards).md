@@ -3,33 +3,32 @@
 ## EventActivity
 |Responsibilities| Collaborators |
 |:---|:---|
-|Display event details (description, date, location, and poster).|EventController|
-|Allow entrants to join or leave the event waiting list. | EntrantActivity |
-| Display a QR code that allows scanning for event sign-up. | EventEditActivity |
-|Provide a button to navigate to eventEditActivity for editing the event (for organizers). | QR Code |
+|Display event details (description, date, location, and poster).|EventDetails|
+|Allow entrants to join or leave the event waiting list. | WaitingListActivity |
+| Display a QR code that allows scanning for event sign-up. | QRCodeUtlis |
+|Provide a button to navigate to add for the event (for organizers). | OrganizerMainActivity |
 
-## EventController
+## EventDetails
 |Responsibilities| Collaborators |
 |:---|:---|
-|Handle the logic for creating and managing events | EventActivity |
-|Fetch event details from EventDB and pass them to EventActivity | EventDB |
-|Manage the waiting list (add/remove entrants) and send updates to EventDB | EntrantController |
-|Randomly select entrants for the lottery and notify them via NotificationController | NotificationController |
-|Handle event edits and update the database via EventDB | |
+|Handle the logic for creating and managing events | Event |
+|Fetch event details from EventDetails and pass them to Event | EventDetails |
+|Manage the waiting list (add/remove entrants) and send updates to Event | EntrantAdapter |
+|Handle event edits and update the database via Event | |
 |Check for geolocation restrictions (if applicable) | |
 
 ## EventEditActivity
 |Responsibilities| Collaborators |
 |:---|:---|
-|Allow organizers to edit event details (title, description, date, capacity, etc.).| EventController |
-|Allow organizers to upload or update event posters| EventDB |
+|Allow organizers to edit event details (title, description, date, capacity, etc.).| EventDetails |
+|Allow organizers to upload or update event posters| OrganizerMainActivity |
 |Allow organizers to enable/disable geolocation requirements||
 |Provide a button to delete an event||
 
-## EventDB
+## Event
 |Responsibilities| Collaborators |
 |:---|:---|
-|Store event data such as title, description, location, capacity, and waiting list | EventController |
+|Store event data such as title, description, location, capacity, and waiting list | OrganizerMainActivity |
 |Save, update, and delete event information in Firebase Firestore | Firebase Firestore |
 |Retrieve the list of entrants and their geolocation (if required) from Firebase ||
 |Manage event capacity (limit the number of entrants if set by the organizer)||
@@ -42,9 +41,9 @@
 ## EntrantActivity
 |Responsibilities| Collaborators |
 |:---|:---|
-| Display entrant’s profile information | EntrantController |
-| Show the list of events the entrant has joined | EventActivity |
-| Allow the entrant to view details about events they have joined | NotificationActivity |
+| Display entrant’s profile information | Entrant |
+| Show the list of events the entrant has joined | EventDetails |
+| Allow the entrant to view details about events they have joined | |
 | Provide options to edit profile or upload profile picture ||
 | Display notifications to the entrant (lottery results, new event invites, etc.)||
 
