@@ -1,6 +1,6 @@
 ##  Menu
 
-* [UML](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/UML)
+* [UML](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-3-%E2%80%90%E2%80%90-Half%E2%80%90Way-Checkpoint/UML)
 
 
 ***
