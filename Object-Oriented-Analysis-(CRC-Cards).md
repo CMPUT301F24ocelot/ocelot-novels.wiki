@@ -47,7 +47,7 @@
 | Provide options to edit profile or upload profile picture ||
 | Display notifications to the entrant (lottery results, new event invites, etc.)||
 
-## EntrantController
+## EntrantEventAdapter
 |Responsibilities| Collaborators |
 |:---|:---|
 |Manage the entrant’s profile (name, email, profile picture).| EntrantActivity |
@@ -68,49 +68,49 @@
 
 # Organizer
 
-### OrganizerDB
+### OrganizerMainActivity
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Creates a new organizer profile with details like email, password, and facility information in the Firebase Firestore database.|OrganizerDBConnector|
-Updates organizer profile values in the Firebase Firestore database.|Organizer|
+| Creates a new organizer profile with details like email, password, and facility information in the Firebase Firestore database.|Organizer|
+Updates organizer profile values in the Firebase Firestore database.|OrganizerEventAdapter|
 Reads organizer details from the Firebase Firestore database.
 Deletes an organizer profile from the Firebase Firestore database.
 
-### OrganizerDBConnector
+### OrganizerEventAdapter
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Connects to the Firebase Firestore database to handle operations related to the organizer.|OrganizerDB|
+| Connects to the Firebase Firestore database to handle operations related to the organizer.|Firebase Firestore|
 
 ### Organizer
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Stores the organizer’s email and password.|EventController|
-Manages facility details (such as name, location, and contact information).|EntrantController|
-Creates, publishes, and manages events.|NotificationController|
-Uploads, updates, and manages event posters.|PoolingSystem|
-Views and manages the entrants on the waiting list.|QR Code|
-Sets and enforces limits on the number of entrants for an event.
-Draws participants for events based on available spots.
-Sends notifications to entrants about event invitations, cancellations, and updates.
+| Stores the organizer’s email and password.|EventDetails|
+Manages facility details (such as name, location, and contact information).|Entrant|
+Creates, publishes, and manages events.|NotificationFragment|
+Uploads, updates, and manages event posters.|WaitingListActivity|
+Views and manages the entrants on the waiting list.|InvitedEntrantsActivity|
+Sets and enforces limits on the number of entrants for an event.|SelectedEntrantsActivity|
+Draws participants for events based on available spots.|CancelledEntrantsActivity|
+Sends notifications to entrants about event invitations, cancellations, and updates.|ConfirmedEntrantsActivity|
 Replaces canceled participants by re-sampling from the waiting list.
 
 ### OrganizerProfileManager
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Allows organizers to update and manage their profile details (name, email, contact information, and facility).|OrganizerDB|
-Provides access to the organizer’s event history and facility information.|EventController|
-Enables the organizer to edit or delete event-related details as necessary.|NotificationController|
+| Allows organizers to update and manage their profile details (name, email, contact information, and facility).|Entrant|
+Provides access to the organizer’s event history and facility information.|EventArrayAdapter|
+Enables the organizer to edit or delete event-related details as necessary.|NotificationFragment|
 
-### OrganizerManagementController
+### OrganizerEventAdapter
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Manages the organizer’s responsibilities related to event creation and management.|EventController|
-Facilitates the relationship between events and the waiting list for the organizer.|PoolingSystem|
+| Manages the organizer’s responsibilities related to event creation and management.|Event|
+Facilitates the relationship between events and the waiting list for the organizer.|OrganizerMainActivity|
 Provides an interface for the organizer to view and monitor waiting list participants and event status.|QR Code|
 
 
@@ -154,7 +154,7 @@ Provides administrators with access to view profile details, including contact i
 | --- | --- |
 | Oversees admin functions like removing inappropriate users, events, and facilities.|UserController|
 Allows admins to manage facilities, users, and events at a higher level.|EventController|
-Provides administrative control over system components for moderation and compliance with policies.|NotificationController|
+Provides administrative control over system components for moderation and compliance with policies.|NotificationFragment|
 
 
 ***
@@ -166,7 +166,7 @@ Provides administrative control over system components for moderation and compli
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Displays notifications to users (entrants and organizers).|NotificationController|
+| Displays notifications to users (entrants and organizers).|NotificationFragment|
 Allows users to view details about notifications (e.g., lottery results, event updates).|EntrantActivity|
 Provides a user interface for dismissing or marking notifications as read.|EventDetails|
 
@@ -219,19 +219,11 @@ Offers access to notification settings, which are managed via NotificationContro
 
 | Responsibilities | Collaborators |
 | --- | --- |
-| Manages profile information for users (entrants and organizers).|ProfileActivity|
-Fetches profile details from ProfileDB and passes them to ProfileActivity.|ProfileDB|
-Handles updates to profile information (e.g., name, email, profile picture).|NotificationController|
+| Manages profile information for users (entrants and organizers).|Firebase Firestore|
+Fetches profile details from ProfileDB and passes them to ProfileActivity.|Entrant|
+Handles updates to profile information (e.g., name, email, profile picture).|NotificationFragment|
 Manages profile picture uploads and changes, storing them in ProfileDB.
 Interacts with NotificationController to access and update user notification settings as part of the profile.
-
-### ProfileDB
-
-| Responsibilities | Collaborators |
-| --- | --- |
-| Stores user profile data, including name, email, and profile picture.|ProfileController|
-Saves, updates, and retrieves profile information from Firebase Firestore.|Firebase Firestore|
-Manages profile picture data, including uploads, updates, and removals.
 
 ### NotificationFragment
 
@@ -240,18 +232,6 @@ Manages profile picture data, including uploads, updates, and removals.
 | Manages NotificationPreferences and provides access to user-specific settings.|NotificationUtlis|
 Allows other classes (such as ProfileController) to enable or disable notifications for specific events and types based on user preferences.|NotificationUtlis|
 Applies notification settings when sending notifications.
-
-
-***
-
-
-# PoolingSystem
-
-| Responsibilities | Collaborators |
-| --- | --- |
-| Randomly selects entrants from the waiting list based on the number of available spots for an event.|WaitingListActivity|
-Manages re-selection if a selected entrant cancels or declines the invitation.|EventController|
-Communicates results to NotificationController to notify selected entrants.|NotificationFragment|
 
 
 ***
