@@ -45,7 +45,7 @@ TODO:
 
 ***
 
-## Meeting 4 - Oct 8, Friday
+## Meeting 4 - Oct 29, Friday
 
 * Members in Attendance: Dipen, Rishav, Akshay, Gareth, Rohan
 
@@ -56,6 +56,22 @@ Meeting Notes:
 
 TODO:
 * Submit part 3 and refine code and the architecture for final part
+
+
+
+***
+
+## Meeting 5 - Nov 23, Saturday
+
+* Members in Attendance: Dipen, Akshay, Gareth, Rohan, Nathan
+
+Meeting Notes:
+* Finalize the project part 4 for each sub-team and members.
+* Start writing more unit and UI tests and CRC Cards update.
+* Update Code as per part 3 feedback from TA.
+
+TODO:
+* Update the existing code and start with part 4
 
 
 
