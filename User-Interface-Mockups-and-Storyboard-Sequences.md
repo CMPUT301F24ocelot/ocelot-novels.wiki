@@ -1,18 +1,17 @@
 # User Interface Mockups
 
 ## Entrant/User Mockups
-<img width="774" alt="Entrant1" src="https://github.com/user-attachments/assets/ff8c47ca-f0a5-4514-b763-b257bd8a52b6">
-<img width="774" alt="Entrant2" src="https://github.com/user-attachments/assets/40278d22-3537-413e-a61a-7c3d9a71b578">
-<img width="590" alt="Entrant3" src="https://github.com/user-attachments/assets/bca98815-b12c-4644-9dfc-c0ea98c87190">
-
+<img width="221" alt="Screen Shot 2024-12-02 at 3 48 25 PM" src="https://github.com/user-attachments/assets/69b9e041-dda4-44da-9712-966bba62986e">
+<img width="802" alt="Screen Shot 2024-12-02 at 3 47 56 PM" src="https://github.com/user-attachments/assets/24173609-ffb4-42bb-819c-d07f2823e089">
+<img width="809" alt="Screen Shot 2024-12-02 at 3 48 13 PM" src="https://github.com/user-attachments/assets/aad31c24-87d2-48fd-8468-f0e6d8deff07">
 
 ***
 
 
 ## Organizer Mockups
-<img width="773" alt="Organizer1" src="https://github.com/user-attachments/assets/121bb6de-2951-4cc6-a032-f8a4d4d7d541">
-<img width="771" alt="Organizer2" src="https://github.com/user-attachments/assets/52c307b6-c579-4113-a2fb-fb290194c3d0">
-<img width="498" alt="Organizer3" src="https://github.com/user-attachments/assets/5784364c-5de1-4622-9853-e00e6d1d6cbe">
+<img width="815" alt="Screen Shot 2024-12-02 at 3 48 41 PM" src="https://github.com/user-attachments/assets/61df144e-75f5-4f30-bab2-59dfcbd4bc51">
+<img width="803" alt="Screen Shot 2024-12-02 at 3 48 55 PM" src="https://github.com/user-attachments/assets/92b6d5f5-b0ff-43d7-9209-75576929f9bb">
+<img width="430" alt="Screen Shot 2024-12-02 at 3 49 07 PM" src="https://github.com/user-attachments/assets/87773472-11f9-4ee3-a207-fc2afbc0f127">
 
 
 
@@ -21,9 +20,8 @@
 
 
 ## Admin Mockups
-<img width="771" alt="Admin1" src="https://github.com/user-attachments/assets/f4137fb9-b29e-4544-8833-01b7fcfb285c">
-<img width="772" alt="Admin2" src="https://github.com/user-attachments/assets/666e689d-b0c4-4e50-a871-d986e1241343">
-
+<img width="807" alt="Screen Shot 2024-12-02 at 3 49 19 PM" src="https://github.com/user-attachments/assets/ef94aff8-8c46-4bc8-830c-30f32a124c61">
+<img width="774" alt="Screen Shot 2024-12-02 at 3 49 37 PM" src="https://github.com/user-attachments/assets/872ff3ef-3ebf-4c6d-90f0-04a3c754297e">
 
 
 ***
