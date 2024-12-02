@@ -30,9 +30,9 @@
 |:---|:---|
 | Store event data such as title, description, location, capacity, and waiting list. | OrganizerMainActivity |
 | Save, update, and delete event information in Firebase Firestore. | Firebase Firestore |
-| Retrieve the list of entrants and their geolocation (if required) from Firebase. | |
-| Manage event capacity (limit the number of entrants if set by the organizer). | |
-| Store the event poster image. | |
+| Retrieve the list of entrants and their geolocation (if required) from Firebase. |MapsActivity |
+| Manage event capacity (limit the number of entrants if set by the organizer). |CreateEventActivity |
+| Store the event poster image. |CreateEventActivity |
 
 ---
 
