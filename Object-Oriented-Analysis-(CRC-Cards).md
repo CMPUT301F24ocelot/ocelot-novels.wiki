@@ -43,9 +43,9 @@
 |:---|:---|
 | Display entrant’s profile information. | Entrant |
 | Show the list of events the entrant has joined. | EventDetails |
-| Allow the entrant to view details about events they have joined. | |
-| Provide options to edit profile or upload profile picture. | |
-| Display notifications to the entrant (lottery results, new event invites, etc.). | |
+| Allow the entrant to view details about events they have joined. |Entrant.WaitingListActivity |
+| Provide options to edit profile or upload profile picture. |Entrant.ProfileActivity|
+| Display notifications to the entrant (lottery results, new event invites, etc.). |MyFirebaseMessagingServices |
 
 ## EntrantEventAdapter
 | Responsibilities | Collaborators |
