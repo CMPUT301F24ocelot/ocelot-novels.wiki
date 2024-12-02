@@ -9,6 +9,8 @@
 * [CRC Cards](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Object-Oriented-Analysis-(CRC-Cards))
 * [User Interface Mockups and Storyboard Sequences](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
 * [Project Part 3 -- Half-Way Checkpoint](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-3-%E2%80%90%E2%80%90-Half%E2%80%90Way-Checkpoint)
+* [Project Part 4 -- Final Checkpoint](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint)
+
 
 
 ## Team Members
