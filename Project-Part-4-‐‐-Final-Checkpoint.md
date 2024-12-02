@@ -1,6 +1,6 @@
 ## Menu
 
-* [Object-Oriented Design](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-4-Final-Checkpoint/object-oriented-design)
+* [Object-Oriented Design](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint#object-oriented-design)
 
 
 ***
