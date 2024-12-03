@@ -1,9 +1,12 @@
 ## Menu
 
-* [Object-Oriented Design](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint#object-oriented-design)
+* [UML](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Project-Part-4-%E2%80%90%E2%80%90-Final-Checkpoint#object-oriented-design)
+* [Updated CRC Cards](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/Object-Oriented-Analysis-(CRC-Cards))
+* [Updated UI Mockups](https://github.com/CMPUT301F24ocelot/ocelot-novels/wiki/User-Interface-Mockups-and-Storyboard-Sequences)
+* [Product Backlog](https://github.com/orgs/CMPUT301F24ocelot/projects/1/views/1)
+* [Sprint Planning](https://github.com/orgs/CMPUT301F24ocelot/projects/1/views/2)
 
 
-***
 
 
 ## Object-Oriented Design
