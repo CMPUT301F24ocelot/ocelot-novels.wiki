@@ -73,5 +73,19 @@ Meeting Notes:
 TODO:
 * Update the existing code and start with part 4
 
+***
+
+## Meeting 6 - Dec 2, Saturday
+
+* Members in Attendance: Dipen, Akshay, Gareth, Rohan, Nathan, Rishav
+
+Meeting Notes:
+* Test the project part 4 and final touchups.
+* Update UI Mockups and CRC Cards.
+* Update Code as per feedback from TA.
+
+TODO:
+* Demo and Chill!
+
 
 
